@@ -1,0 +1,21 @@
+{
+    "name": "yboukamir/departs-train",
+    "description": "Plugin WordPress affichant les prochains départs de train en temps réel (API iRail / SNCB), avec cache et gestion fine des erreurs.",
+    "type": "wordpress-plugin",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Yassine Boukamir",
+            "homepage": "https://boukamir.be"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.6"
+    },
+    "scripts": {
+        "test": "phpunit"
+    }
+}
