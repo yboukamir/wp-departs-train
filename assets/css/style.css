@@ -1,0 +1,83 @@
+/* Départs de Train (iRail) — styles du shortcode */
+
+.departs-train {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+	max-width: 520px;
+	margin: 1.5em 0;
+	border: 1px solid #DCE3E1;
+	border-radius: 8px;
+	overflow: hidden;
+}
+
+.departs-train__title {
+	margin: 0;
+	padding: 0.75em 1em;
+	font-size: 1em;
+	font-weight: 600;
+	background: #0F766E;
+	color: #ffffff;
+}
+
+.departs-train__table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 0.92em;
+}
+
+.departs-train__table th {
+	text-align: left;
+	padding: 0.5em 1em;
+	font-size: 0.78em;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: #555B68;
+	border-bottom: 1px solid #DCE3E1;
+}
+
+.departs-train__table td {
+	padding: 0.55em 1em;
+	border-bottom: 1px solid #F0F2F1;
+	color: #16181D;
+}
+
+.departs-train__row--canceled td {
+	color: #9AA0AA;
+	text-decoration: line-through;
+}
+
+.departs-train__badge {
+	display: inline-block;
+	padding: 0.15em 0.6em;
+	border-radius: 999px;
+	font-size: 0.82em;
+	font-weight: 600;
+}
+
+.departs-train__badge--ontime {
+	background: #E4F5F1;
+	color: #0F766E;
+}
+
+.departs-train__badge--delay {
+	background: #FDEEDD;
+	color: #B45309;
+}
+
+.departs-train__badge--canceled {
+	background: #FBE7E7;
+	color: #B42318;
+}
+
+.departs-train--error,
+.departs-train--empty {
+	padding: 1em;
+	background: #FBE7E7;
+	color: #7A271A;
+	border-radius: 8px;
+	max-width: 520px;
+}
+
+.departs-train--empty {
+	background: #F0F2F1;
+	color: #555B68;
+}
